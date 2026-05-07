@@ -4,9 +4,9 @@
 
 # Retirer les commentaires ci-dessous et complétez ce script
 
-# nom = ???
-# prenom = ???
-# promo = ???
+# nom = LELO
+# prenom = Ségolène
+# promo = B1
 #
 
 # print(f"Bonjour ! Je reponds au nom de {nom} {prenom}, promotion {promo}")
